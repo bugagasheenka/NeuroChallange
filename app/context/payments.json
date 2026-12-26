@@ -1,0 +1,4 @@
+{
+  "_schema": "student, period, status (оплачено|не оплачено), lessons, balance, receiptUrl, notify",
+  "items": []
+}

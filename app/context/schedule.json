@@ -1,0 +1,4 @@
+{
+  "_schema": "day (Пн..Вс), time (HH:MM:00), student, topic, status, link",
+  "items": []
+}

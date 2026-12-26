@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Кабинет репетитора — каркас Mini App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Кабинет репетитора <span class="tag">каркас</span></div>
+    <div id="role-bar" class="role-bar" hidden>
+      <span id="current-role"></span>
+      <button id="exit-role" type="button">Сменить роль</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="login" class="screen">
+      <h1>Вход</h1>
+      <p class="hint">Выберите роль (авторизация — заглушка).</p>
+      <div class="cards">
+        <button class="folder-card" data-role="tutor" type="button">
+          <div class="folder-tab"></div>
+          <div class="folder-body"><strong>Репетитор</strong><span>Расписание, ученики, абонементы</span></div>
+        </button>
+        <button class="folder-card" data-role="student" type="button">
+          <div class="folder-tab"></div>
+          <div class="folder-body"><strong>Ученик</strong><span>Расписание, домашка, материалы</span></div>
+        </button>
+        <button class="folder-card" data-role="parent" type="button">
+          <div class="folder-tab"></div>
+          <div class="folder-body"><strong>Родитель</strong><span>Статусы, абонемент, уведомления</span></div>
+        </button>
+      </div>
+    </section>
+
+    <section id="app" class="screen" hidden>
+      <nav id="tabs" class="tabs"></nav>
+      <div id="view"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
